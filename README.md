@@ -5,13 +5,13 @@ Bug reports and ideas for **SAGE (Stat Analysis & Gear Evaluator)**, a gearing a
 This repository holds reports only. Get SAGE from [CurseForge](https://www.curseforge.com/wow/addons/sage-stat-analysis-gear-evaluator) (author: BaelorStormbreaker).
 
 ## Report a bug or suggest an idea
-**[Start a new report here](https://github.com/BaelorStormbreaker/SAGE-feedback/issues/new/choose)**
+**[Send a report with this form](https://tally.so/r/OQGqD7)**. No account needed, and you can attach a screenshot.
 
-1. Click the link above (or **Issues > New issue** at the top of this page).
-2. Choose **Bug report** or **Idea or suggestion**.
-3. For bugs: in game, click SAGE's **Report** button (or type `/sage report`), copy the text and paste it into the form. It tells us your SAGE version, class, level, active route and the last error, so we can find the problem faster.
+1. In game, click SAGE's **Report** button (or type `/sage report`) and copy the text. It tells us your SAGE version, class, level, active route and the last error, so we can find the problem faster.
+2. Open the form, paste the text into **SAGE Report text**, and say what happened.
+3. Your report appears here as an issue labelled **from form**, where you can follow it.
 
-You need a free GitHub account to post.
+**Have a GitHub account?** You can also [open a report here directly](https://github.com/BaelorStormbreaker/SAGE-feedback/issues/new/choose) (**Bug report** or **Idea or suggestion**), which lets you reply to questions.
 
 ## Before you report
 - **Update first.** Only the latest version of SAGE is supported. Update in your CurseForge app, then check the problem is still there.
