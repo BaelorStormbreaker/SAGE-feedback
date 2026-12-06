@@ -18,10 +18,13 @@ This repository holds reports only. Get SAGE from [CurseForge](https://www.curse
 - **Check the known issues below** and the FAQ on the CurseForge page.
 
 ## Known issues
-Last updated for SAGE 1.0.0.
+Last updated for SAGE 1.7.0.
 
 | Issue | Status |
 |---|---|
+| Clicking a random-suffix item ("of the Tiger") after a full scan shows "No items found" | Fixed in 1.7.0 |
+| Long item names run under the "Best · Cheapest" tags in the Auction House panel | Fixed in 1.7.0 |
+| Full scans leave out items the game is still loading | Fixed in 1.7.0 |
 | "attempt to index local 'color' (a secret table value...)" when pressing Shift | Fixed in 0.12.0 |
 | "attempt to compare ... a secret number value" in tooltips | Fixed in 0.9.0 |
 | Set bonuses, "Use:" and proc effects aren't scored | By design for now; set pieces get a note |
