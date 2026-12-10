@@ -18,10 +18,11 @@ This repository holds reports only. Get SAGE from [CurseForge](https://www.curse
 - **Check the known issues below** and the FAQ on the CurseForge page.
 
 ## Known issues
-Last updated for SAGE 1.7.0.
+Last updated for SAGE 1.7.2.
 
 | Issue | Status |
 |---|---|
+| Slow Auction House scans (long wait for the list, or for a full scan another addon such as Auctionator just used) | Fixed in 1.7.2 |
 | Clicking a random-suffix item ("of the Tiger") after a full scan shows "No items found" | Fixed in 1.7.0 |
 | Long item names run under the "Best · Cheapest" tags in the Auction House panel | Fixed in 1.7.0 |
 | Full scans leave out items the game is still loading | Fixed in 1.7.0 |
