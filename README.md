@@ -18,7 +18,7 @@ This repository holds reports only. Get SAGE from [CurseForge](https://www.curse
 - **Check the known issues below** and the FAQ on the CurseForge page.
 
 ## Known issues
-Last updated for SAGE 1.7.2.
+Last updated for SAGE 1.8.0.
 
 | Issue | Status |
 |---|---|
